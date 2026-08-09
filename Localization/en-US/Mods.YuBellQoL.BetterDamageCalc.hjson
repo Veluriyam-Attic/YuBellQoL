@@ -1,0 +1,24 @@
+Line1: --------------Damage Contribution Stats--------------
+DamageDealt: " has dealt damage of : "
+Percentage1: ", accounting for "
+Percentage2: % of the total damage.
+Percentage3: %.
+Line2: -----------------------------------------
+YouHaveHit: "You have hit "
+TimesAndCrit: " times, and crit "
+TimesAndCritRate: " times, the crit rate is "
+SegMark: "(Part of "
+OtherDamage: "Other damage(May include other part of this NPC): "
+OtherDamageSegs: For other damage, please check the main part of this NPC.
+OtherDamageTooSmall: Other damage is much smaller than damage caused by the player, so it is not calculated.
+Dot: .
+CalcByNPC: Calculate the damage taken by NPCs
+CalcByNPCDescription: If enabled, the damage of each source for each NPC will be calculated separately
+CalcOtherDmg: "[Experimental] Calculate other damage"
+CalcOtherDmgDescription:
+	'''
+	If enabled, display the damage taken by NPCs except damage by player, 
+	Only take effect when Calculate the damage taken by NPCs is enabled.
+	This config is an experimental one, and the accuracy of the value cannot be guaranteed due to technical limitations
+	'''
+BDCConfig.DisplayName: BetterDamageCalc Config

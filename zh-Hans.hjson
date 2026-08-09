@@ -1,0 +1,14 @@
+Mods: {
+	YuBellQoL: {
+		// BossDefeatStateSwitch.DefeatConfig.DisplayName: Defeat Config
+
+		Configs: {
+			DefeatConfig: {
+				EnbaleBossDefeatSwitch: {
+					// Label: Enbale Boss Defeat Switch
+					// Tooltip: ""
+				}
+			}
+		}
+	}
+}

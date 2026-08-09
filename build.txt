@@ -1,0 +1,11 @@
+displayName = Yu's QoL
+author = 虞悖
+version = 0.0.0.1
+side = both
+playableOnPreview = false
+hideCode = false
+hideResources = true
+includeSource = true
+translationMod = false
+includePDB = true
+buildIgnore = *.csproj, *.user, obj\*, bin\*, .vs\*, .git\*,*.gitignore,*.gitattributes,*.sln,*.README

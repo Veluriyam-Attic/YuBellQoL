@@ -1,0 +1,17 @@
+﻿global using System;
+global using System.Collections.Generic;
+global using System.Linq;
+global using System.Text;
+global using System.Threading.Tasks;
+global using Terraria.ModLoader;
+global using Microsoft.Xna.Framework;
+global using Terraria;
+global using Terraria.Localization;
+global using YuBellQoL.Features.BetterDamageCalc.Content;
+global using System.ComponentModel;
+global using Terraria.ModLoader.Config;
+global using YuBellQoL.Features.BetterDamageCalc.DamageCalc;
+global using System.Reflection;
+global using Mono.Cecil.Cil;
+global using MonoMod.Cil;
+global using Terraria.UI;
