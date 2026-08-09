@@ -2,6 +2,7 @@
 
 internal class DefeatConfig : ModConfig
 {
+
     public override string LocalizationCategory => "BossDefeatStateSwitch";
 
     public static DefeatConfig Instance;
@@ -15,5 +16,12 @@ internal class DefeatConfig : ModConfig
 
     [ReloadRequired]
     [DefaultValue(true)]
+    [LabelKey("$Mods.YuBellQoL.BossDefeatStateSwitch.DefeatConfig.EnbaleBossDefeatSwitch.Label")]
+    [TooltipKey("$Mods.YuBellQoL.BossDefeatStateSwitch.DefeatConfig.EnbaleBossDefeatSwitch.Tooltip")]
     public bool EnbaleBossDefeatSwitch;
+
+    [DefaultValue(true)]
+    [LabelKey("$Mods.YuBellQoL.BossDefeatStateSwitch.DefeatConfig.OnEnterWorldInfo.Label")]
+    [TooltipKey("$Mods.YuBellQoL.BossDefeatStateSwitch.DefeatConfig.OnEnterWorldInfo.Tooltip")]
+    public bool OnEnterWorldInfo;
 }

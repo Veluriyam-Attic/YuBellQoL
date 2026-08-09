@@ -1,1 +1,23 @@
+﻿DefeatConfig: {
+	DisplayName: Boss击败状态切换设置
 
+	EnbaleBossDefeatSwitch: {
+		Label: 是否开启切换Boss击败状态功能
+		Tooltip: 默认开启，需要重载
+	}
+
+	OnEnterWorldInfo: {
+		Label: 开关进入世界的提示信息
+		Tooltip: 默认开启
+	}
+}
+
+Failed: 右键切换失败：无法定位 [{0}] 的真实击败状态
+Success: 右键切换成功：[{0}] -> [{1}]
+Defeated: 已击败
+Alive: 未击败
+OnEnterWorldInfo: 
+	'''
+	Boss列表现在右键可以切换Boss击败状态！
+	可以在模组配置中关闭该功能和本条信息提示
+	'''

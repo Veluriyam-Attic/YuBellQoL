@@ -13,10 +13,15 @@ OtherDamageSegs: 关于其他伤害，请查看该NPC的主体部位。
 OtherDamageTooSmall: 其他伤害远小于玩家造成的伤害，故不进行计算。
 Dot: 。
 CalcByNPC: 计算NPC所受伤害
-CalcByNPCDescription: 开启后会分别计算每种NPC所受每种来源的伤害数值
+CalcByNPCDescription:
+	'''
+	默认关闭
+	开启后会分别计算每种NPC所受每种来源的伤害数值
+	'''
 CalcOtherDmg: "[实验用法]计算其他伤害"
 CalcOtherDmgDescription:
 	'''
+	默认关闭
 	开启后显示NPC所受除玩家攻击伤害外的伤害，
 	仅在开启计算NPC所受伤害时生效
 	该设置为实验用法，受技术限制无法保证数值的准确性

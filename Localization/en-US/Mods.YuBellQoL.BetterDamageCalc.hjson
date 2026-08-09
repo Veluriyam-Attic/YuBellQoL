@@ -13,10 +13,15 @@ OtherDamageSegs: For other damage, please check the main part of this NPC.
 OtherDamageTooSmall: Other damage is much smaller than damage caused by the player, so it is not calculated.
 Dot: .
 CalcByNPC: Calculate the damage taken by NPCs
-CalcByNPCDescription: If enabled, the damage of each source for each NPC will be calculated separately
+CalcByNPCDescription:
+	'''
+	Disable by Default.
+	If enabled, the damage of each source for each NPC will be calculated separately
+	'''
 CalcOtherDmg: "[Experimental] Calculate other damage"
 CalcOtherDmgDescription:
 	'''
+	Disable by Default.
 	If enabled, display the damage taken by NPCs except damage by player, 
 	Only take effect when Calculate the damage taken by NPCs is enabled.
 	This config is an experimental one, and the accuracy of the value cannot be guaranteed due to technical limitations
