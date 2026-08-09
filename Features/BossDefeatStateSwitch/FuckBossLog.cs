@@ -1,19 +1,3 @@
-// ============================================================
-// 本文件用于对 BossChecklist（BCL）做弱引用兼容的补丁：
-// 1. 把 BCL 目录里的“*”星号标记替换为空字符串；
-// 2. 修改目录条目的右键逻辑：右键时不再只改 BCL 的显示状态，
-//    而是顺着“是否已击败”的 Func<bool> 委托的 IL，追到真正
-//    存状态的字段/属性（可能是原版的 NPC.downedBoss1，也可能
-//    是别的 mod 的存档字段/自动属性 backing field），直接
-//    SetValue 修改真实击败状态。
-// ============================================================
-
-// 用别名固定指向 System.Reflection.Emit 的类型，避免和全局 using 的 Mono.Cecil.Cil 同名类型冲突
-using EmitOpCode = System.Reflection.Emit.OpCode;
-using EmitOpCodes = System.Reflection.Emit.OpCodes;
-using EmitOperandType = System.Reflection.Emit.OperandType;
-
-
 namespace YuBellQoL.Features.BossDefeatStateSwitch;
 
 public class FuckBossLog : ModType
