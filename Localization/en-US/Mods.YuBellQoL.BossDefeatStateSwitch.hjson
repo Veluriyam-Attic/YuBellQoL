@@ -1,4 +1,4 @@
-﻿DefeatConfig: {
+DefeatConfig: {
 	DisplayName: Boss Defeat State Switch
 
 	EnbaleBossDefeatSwitch: {
@@ -16,7 +16,7 @@ Failed: Right-click toggle failed: unable to locate the real defeated state of [
 Success: Right-click toggle successful: [{0}] -> [{1}]
 Defeated: Defeated
 Alive: Alive
-OnEnterWorldInfo: 
+OnEnterWorldInfo:
 	'''
 	On the Boss Checklist, right-clicking now allows you to toggle the Boss defeat status!
 	Can be disabled this feature and this message in the mod configuration.
