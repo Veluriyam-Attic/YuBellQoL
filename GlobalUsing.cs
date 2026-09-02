@@ -15,3 +15,5 @@ global using System.Reflection;
 global using Mono.Cecil.Cil;
 global using MonoMod.Cil;
 global using Terraria.UI;
+global using Terraria.GameContent.UI.Elements;
+global using Microsoft.Xna.Framework.Graphics;
