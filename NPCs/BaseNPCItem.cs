@@ -4,7 +4,6 @@ public abstract class BaseNPCItem : ModItem
 {
     public abstract int NPCType { get; }
 
-    }
     protected void RegisterCatchable() => CatchableGlobalNPC.Register(NPCType, Type);
 
     public override string Texture => $"Terraria/Images/NPC_{NPCType}";
