@@ -1,18 +1,14 @@
-﻿using ReLogic.Content;
-using Terraria.GameContent.Tile_Entities;
+﻿namespace YuBellQoL.NPCs.TownNPCs.TownItem;
 
-namespace YuBellQoL.TownNPCs.NPCItem;
-
-public abstract class BaseNPCItem : ModItem
+public abstract class BaseTowntem : BaseNPCItem
 {
-    public abstract int NPCType { get; }
-
     private Asset<Texture2D> _headTexture;
     private float _headHalfHeight;
 
     public override string Texture => $"Terraria/Images/NPC_Head_{NPC.TypeToDefaultHeadIndex(NPCType)}";
-    public override LocalizedText DisplayName => Lang.GetNPCName(NPCType);
-    public override LocalizedText Tooltip => Language.GetText($"Mods.YuBellQoL.Items.NPCItem.CommonTooltip");
+    public override LocalizedText Tooltip => Language.GetText($"Mods.YuBellQoL.Items.TownItem.CommonTooltip");
+
+    public override void SetStaticDefaults() => Main.npcCatchable[NPCType] = true;
 
     public override void SetDefaults()
     {
@@ -22,17 +18,8 @@ public abstract class BaseNPCItem : ModItem
         _headTexture = TextureAssets.NpcHead[NPC.TypeToDefaultHeadIndex(NPCType)];
         _headHalfHeight = Item.height / 2f;
 
-        Item.rare = ItemRarityID.Quest;
-        Item.maxStack = 9999;
-        Item.UseSound = SoundID.Item44;
-
-        Item.useStyle = ItemUseStyleID.Swing;
-        Item.useTime = 10;
-        Item.useAnimation = 10;
-        Item.noUseGraphic = true;
-        Item.consumable = true;
-        Item.maxStack = 9999;
-        Item.makeNPC = NPCType;
+        // 别删
+        base.SetDefaults();
     }
 
     public override bool PreDrawInWorld(SpriteBatch spriteBatch, Color lightColor, Color alphaColor, ref float rotation, ref float scale, int whoAmI)
@@ -40,7 +27,7 @@ public abstract class BaseNPCItem : ModItem
         Vector2 drawPosition = Item.Center - Main.screenPosition - new Vector2(Item.width / 2f, _headHalfHeight);
 
         QuickDraw.GlowOutline.Draw(
-            2,
+            1,
             Pi.Pi_6,
             _headTexture.Value,
             drawPosition,
@@ -55,7 +42,7 @@ public abstract class BaseNPCItem : ModItem
         Vector2 drawPosition = position - new Vector2(Item.width / 2f, _headHalfHeight);
 
         QuickDraw.GlowOutline.Draw(
-            2,
+            1,
             Pi.Pi_6,
             _headTexture.Value,
             drawPosition,

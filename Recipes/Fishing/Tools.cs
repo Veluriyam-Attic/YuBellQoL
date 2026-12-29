@@ -38,11 +38,17 @@ public class Tools : ModSystem
         // 蛛丝吊索
         Recipe.Create(WebSlinger)
             .AddCondition(EnhancedStyle)
+            .AddIngredient(WebRope, 5)
+            .AddTile(TileID.Anvils)
+            .Register();
+
+        Recipe.Create(WebSlinger)
+            .AddCondition(ImprovedStyle)
             .AddIngredient(SpiderFang)
             .AddIngredient(WebRope, 5)
             .AddTile(TileID.Anvils)
             .Register();
-        
+
         // 优质钓鱼线
         Recipe.Create(HighTestFishingLine)
             .AddCondition(EnhancedStyle)

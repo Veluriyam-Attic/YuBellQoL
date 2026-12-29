@@ -1,0 +1,45 @@
+Conditions: {
+	UnlimitedStyle: Enable "Unlimited" Style
+	EnhancedStyle: Enable "Enhanced" or higher Style
+	ImprovedStyle: Enable "Improved" or higher Style
+}
+
+Configs: {
+	StyleConfig: {
+		Style: {
+			Label: Style Selection
+			Tooltip:
+				'''
+				Select the style you want:
+				Default is Enhanced Style
+				'''
+		}
+
+		DisplayName: QoL Style
+	}
+
+	QolStyle: {
+		Unlimited: {
+			Tooltip: ""
+			Label: Unlimited
+		}
+
+		Enhanced: {
+			Tooltip: ""
+			Label: Enhanced
+		}
+
+		Improved: {
+			Tooltip: ""
+			Label: Improved
+		}
+
+		Tooltip: ""
+	}
+}
+
+Items: {
+	TownItem.CommonTooltip: ""
+	NPCItem.CommonTooltip: ""
+	CritterItem.CommonTooltip: ""
+}

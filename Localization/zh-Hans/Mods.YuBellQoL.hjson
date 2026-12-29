@@ -1,0 +1,45 @@
+Conditions: {
+	UnlimitedStyle: 启用「无限」预设
+	EnhancedStyle: 启用「增强」预设
+	ImprovedStyle: 启用「改进」预设
+}
+
+Configs: {
+	StyleConfig: {
+		Style: {
+			Label: 预设选择
+			Tooltip:
+				'''
+				选择你想要的预设：
+				默认为增强预设
+				'''
+		}
+
+		DisplayName: QoL预设
+	}
+
+	QolStyle: {
+		Unlimited: {
+			Tooltip: ""
+			Label: 无限
+		}
+
+		Enhanced: {
+			Tooltip: ""
+			Label: 增强
+		}
+
+		Improved: {
+			Tooltip: ""
+			Label: 改进
+		}
+
+		Tooltip: ""
+	}
+}
+
+Items: {
+	TownItem.CommonTooltip: ""
+	NPCItem.CommonTooltip: ""
+	CritterItem.CommonTooltip: ""
+}
