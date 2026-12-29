@@ -1,27 +1,11 @@
-﻿namespace YuBellQoL.NPCs;
+namespace YuBellQoL.NPCs;
 
 public abstract class BaseNPCItem : ModItem
 {
     public abstract int NPCType { get; }
 
-    public class CatchableGlobalNPC : GlobalNPC 
-    {
-        public int NPCTypeCloned = -1;
-        public int ItemTypeCloned = -1;
-
-        public override bool AppliesToEntity(NPC entity, bool lateInstantiation) => entity.type == NPCTypeCloned;
-
-        public override void SetDefaults(NPC entity)
-        {
-            entity.catchItem = ItemTypeCloned;
-        }
     }
-
-    public override void Load()
-    {
-        CatchableGlobalNPC.ItemTypeCloned = this.Type;
-        CatchableGlobalNPC.NPCTypeCloned = this.NPCType;
-    }
+    protected void RegisterCatchable() => CatchableGlobalNPC.Register(NPCType, Type);
 
     public override string Texture => $"Terraria/Images/NPC_{NPCType}";
 
@@ -30,6 +14,8 @@ public abstract class BaseNPCItem : ModItem
 
     public override void SetStaticDefaults()
     {
+        RegisterCatchable();
+
         Texture2D texture = TextureAssets.Npc[NPCType].Value;
         int frameCount = Main.npcFrameCount[NPCType];
 
@@ -50,7 +36,6 @@ public abstract class BaseNPCItem : ModItem
         Item.useAnimation = 10;
         Item.noUseGraphic = true;
         Item.consumable = true;
-        Item.maxStack = 9999;
         Item.makeNPC = NPCType;
     }
 }
