@@ -7,6 +7,12 @@
 	<PropertyGroup>
 		
 	</PropertyGroup>
+	<ItemGroup>
+	  <Folder Include="Recipes\TreasureBag\" />
+	</ItemGroup>
+	<ItemGroup>
+	  <ProjectReference Include="..\VeluriyamLib\VeluriyamLib.csproj" />
+	</ItemGroup>
 
 	<!-- References -->
 

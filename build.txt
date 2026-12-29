@@ -2,6 +2,7 @@ displayName = Yu's QoL
 author = 虞悖
 version = 0.0.0.1
 side = both
+modReferences = VeluriyamLib
 playableOnPreview = false
 hideCode = false
 hideResources = true

@@ -1,4 +1,4 @@
-﻿namespace YuBellQoL.Features.BetterDamageCalc.DamageCalc;
+﻿namespace YuBellQoL.Feature.BetterDamageCalc.DamageCalc;
 
 public static class DamageData
 {
@@ -16,7 +16,7 @@ public static class DamageData
     {
         foreach (NPC npc in Main.npc)
         {
-            if (npc.active && (npc.boss || npc.type == 14 || npc.type == 13 || npc.type == 15))
+            if (npc.active && (npc.boss || npc.type == NPCID.EaterofWorldsBody || npc.type == NPCID.EaterofWorldsHead || npc.type == NPCID.EaterofWorldsTail))
             {
                 return true;
             }

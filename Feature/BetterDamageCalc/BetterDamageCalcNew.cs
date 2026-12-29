@@ -1,4 +1,4 @@
-﻿namespace YuBellQoL.Features.BetterDamageCalc;
+﻿namespace YuBellQoL.Feature.BetterDamageCalc;
 
 public class BetterDamageCalcNew : ModSystem
 {

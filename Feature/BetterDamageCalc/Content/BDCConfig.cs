@@ -1,4 +1,4 @@
-﻿namespace YuBellQoL.Features.BetterDamageCalc.Content;
+﻿namespace YuBellQoL.Feature.BetterDamageCalc.Content;
 
 public class BDCConfig : ModConfig
 {

@@ -1,4 +1,4 @@
-﻿namespace YuBellQoL.Features.BetterDamageCalc.DamageCalc;
+﻿namespace YuBellQoL.Feature.BetterDamageCalc.DamageCalc;
 
 public class NPCDataClass
 {

@@ -1,0 +1,30 @@
+﻿namespace YuBellQoL.Recipes.RareDrop;
+
+public class RareTools : ModSystem
+{
+    public override void AddRecipes()
+    {
+        // 骨镐
+        Recipe.Create(BonePickaxe)
+            .AddCondition(EnhancedStyle)
+            .AddIngredient(Bone, 15)
+            .AddTile(TileID.Anvils)
+            .Register();
+
+        // 屠夫链锯
+        Recipe.Create(ButchersChainsaw)
+            .AddCondition(EnhancedStyle)
+            .AddCondition(DownedPlantera)
+            .AddIngredient(IronBar, 5)
+            .AddTile(TileID.MythrilAnvil)
+            .Register();
+
+        // 血锤斧
+        Recipe.Create(BloodHamaxe)
+            .AddCondition(EnhancedStyle)
+            .AddCondition(Hardmode)
+            .AddIngredient(CrimtaneBar, 3)
+            .AddTile(TileID.Anvils)
+            .Register();
+    }
+}
