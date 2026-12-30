@@ -87,9 +87,19 @@ public class Movement : ModSystem
             .AddTile(TileID.Loom)
             .Register();
 
-        //// 魔法海螺
-        //Recipe.Create(MagicConch)
-        //    .AddCondition(ImprovedStyle)
-        //    .AddRecipeGroup(RecipeGroupID.)
+        // 魔法海螺
+        Recipe.Create(MagicConch)
+            .AddCondition(ImprovedStyle)
+            .AddCondition(KilledNPC.AnyEvilBoss)
+            .AddRecipeGroup(VRecipeGroups.AnyShell, 5)
+            .AddIngredient(FallenStar)
+            .AddTile(TileID.HeavyWorkBench)
+            .Register();
+
+        Recipe.Create(MagicConch)
+            .AddCondition(EnhancedStyle)
+            .AddRecipeGroup(VRecipeGroups.AnyShell, 5)
+            .AddTile(TileID.HeavyWorkBench)
+            .Register();
     }
 }

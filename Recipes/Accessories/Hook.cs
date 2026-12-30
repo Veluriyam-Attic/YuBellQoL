@@ -28,7 +28,7 @@ public class Hook : ModSystem
 
         Recipe.Create(WebSlinger)
             .AddCondition(ImprovedStyle)
-            .AddCondition(KilledNPC.HasBeenKilledAny(NPCID.WallCreeper,NPCID.WallCreeperWall,NPCID.BlackRecluse,NPCID.BlackRecluseWall))
+            .AddCondition(KilledNPC.AnyHasBeenKilled(NPCID.WallCreeper,NPCID.WallCreeperWall,NPCID.BlackRecluse,NPCID.BlackRecluseWall))
             .AddIngredient(WebRope, 5)
             .AddTile(TileID.Anvils)
             .Register();
@@ -131,7 +131,7 @@ public class Hook : ModSystem
 
         Recipe.Create(WormHook)
             .AddCondition(ImprovedStyle)
-            .AddCondition(KilledNPC.HasBeenKilledAny(NPCID.BigMimicCorruption,NPCID.BigMimicCrimson))
+            .AddCondition(KilledNPC.AnyHasBeenKilled(NPCID.BigMimicCorruption,NPCID.BigMimicCrimson))
             .AddIngredient(NightKey)
             .AddTile(TileID.MythrilAnvil)
             .Register();
@@ -145,7 +145,7 @@ public class Hook : ModSystem
 
         Recipe.Create(TendonHook)
             .AddCondition(ImprovedStyle)
-            .AddCondition(KilledNPC.HasBeenKilledAny(NPCID.BigMimicCorruption, NPCID.BigMimicCrimson))
+            .AddCondition(KilledNPC.AnyHasBeenKilled(NPCID.BigMimicCorruption, NPCID.BigMimicCrimson))
             .AddIngredient(NightKey)
             .AddTile(TileID.MythrilAnvil)
             .Register();
