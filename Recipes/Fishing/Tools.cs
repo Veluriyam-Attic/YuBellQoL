@@ -26,5 +26,10 @@ public class Tools : ModSystem
             .AddIngredient(LeadBrick, 30)
             .AddTile(TileID.Anvils)
             .Register();
+
+        // 臭臭
+        Recipe.Create(PoopBlock,9999)
+            .AddIngredient<AnglerItem>()
+            .Register();
     }
 }

@@ -40,6 +40,20 @@ Configs: {
 
 		Tooltip: ""
 	}
+
+	ShowDetailRecipGroupConfig: {
+		DisplayName: 显示配方组包含物品详情
+
+		ShowDetailRecipGroup: {
+			Label: 显示配方组包含物品详情
+			Tooltip:
+				'''
+				开启后在合成表中查看时
+				配方组文本的后面会显示具体支持的物品列表
+				默认开启
+				'''
+		}
+	}
 }
 
 Items: {

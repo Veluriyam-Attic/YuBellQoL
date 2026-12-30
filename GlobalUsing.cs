@@ -41,3 +41,4 @@ global using YuBellQoL.NPCs.Beetles;
 global using VeluriyamLib.Content.Recipes.RecipeGroups;
 global using static VeluriyamLib.Content.Recipes.RecipeGroups.QuickRecipeGroup;
 global using static YuBellQoL.Recipes.RecipGroups.NPCItemGroups;
+global using System.Linq;

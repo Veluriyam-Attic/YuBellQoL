@@ -13,6 +13,5 @@ public class NPCItemGroups : ModSystem
             [ItemType<CochinealBeetleItem>(), ItemType<CyanBeetleItem>(), ItemType<LacBeetleItem>()]
             );
 
-
     }
 }

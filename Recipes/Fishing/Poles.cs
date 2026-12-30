@@ -1,4 +1,4 @@
-﻿namespace YuBellQoL.Recipes.Fishing;
+namespace YuBellQoL.Recipes.Fishing;
 
 public class Poles : ModSystem
 {
@@ -23,6 +23,15 @@ public class Poles : ModSystem
             .AddCondition(TownNPC.MovedInBefore(NPCID.Mechanic))
             .AddIngredient(Wire, 10)
             .AddIngredient(Wrench)
+            .AddTile(TileID.Anvils)
+            .Register();
+
+        //玻璃钢钓竿
+        Recipe.Create(FiberglassFishingPole)
+            .AddCondition(EnhancedStyle)
+            .AddIngredient(JungleSpores, 5)
+            .AddIngredient(Vine, 5)
+            .AddIngredient(Glass, 20)
             .AddTile(TileID.Anvils)
             .Register();
 
@@ -78,8 +87,60 @@ public class Poles : ModSystem
 
         // 金钓竿
         Recipe.Create(GoldenFishingRod)
+            .AddCondition(EnhancedStyle)
+            .AddRecipeGroup(BarGroups.AnyGoldBar,15)
+            .AddTile(TileID.MythrilAnvil)
+            .Register();
+
+        Recipe.Create(GoldenFishingRod)
             .AddCondition(ImprovedStyle)
-            .AddCondition(AnglerQuest.Obtained_GoldenFishingRod)
+            .AddIngredient<AnglerItem>()
+            #region 全部肉前有饵力的物品各一份
+            .AddIngredient(ApprenticeBait)
+            .AddIngredient(JourneymanBait)
+            .AddIngredient(MasterBait)
+            .AddIngredient(BlackDragonfly)
+            .AddIngredient(BlackScorpion)
+            .AddIngredient(BlueDragonfly)
+            .AddIngredient(BlueJellyfish)
+            .AddIngredient(Buggy)
+            .AddIngredient(EnchantedNightcrawler)
+            .AddIngredient(Firefly)
+            .AddIngredient(GlowingSnail)
+            .AddIngredient(GoldButterfly)
+            .AddIngredient(GoldDragonfly)
+            .AddIngredient(GoldGrasshopper)
+            .AddIngredient(GoldLadyBug)
+            .AddIngredient(GoldWaterStrider)
+            .AddIngredient(GoldWorm)
+            .AddIngredient(Grasshopper)
+            .AddIngredient(GreenDragonfly)
+            .AddIngredient(Grubby)
+            .AddIngredient(HellButterfly)
+            .AddIngredient(JuliaButterfly)
+            .AddIngredient(LadyBug)
+            .AddIngredient(Lavafly)
+            .AddIngredient(Maggot)
+            .AddIngredient(MagmaSnail)
+            .AddIngredient(MonarchButterfly)
+            .AddIngredient(OrangeDragonfly)
+            .AddIngredient(PinkJellyfish)
+            .AddIngredient(PurpleEmperorButterfly)
+            .AddIngredient(RedAdmiralButterfly)
+            .AddIngredient(RedDragonfly)
+            .AddIngredient(Scorpion)
+            .AddIngredient(Sluggy)
+            .AddIngredient(Snail)
+            .AddIngredient(Stinkbug)
+            .AddIngredient(SulphurButterfly)
+            .AddIngredient(TreeNymphButterfly)
+            .AddIngredient(UlyssesButterfly)
+            .AddIngredient(WaterStrider)
+            .AddIngredient(Worm)
+            .AddIngredient(YellowDragonfly)
+            .AddIngredient(ZebraSwallowtailButterfly)
+            #endregion
+            .AddTile(TileID.CookingPots)
             .Register();
     }
 }

@@ -40,6 +40,15 @@ Configs: {
 
 		Tooltip: ""
 	}
+
+	ShowDetailRecipGroupConfig: {
+		DisplayName: Show Detail Recip Group Config
+
+		ShowDetailRecipGroup: {
+			Label: Show Detail Recip Group
+			Tooltip: ""
+		}
+	}
 }
 
 Items: {
