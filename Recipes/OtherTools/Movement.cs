@@ -14,7 +14,7 @@ public class Movement : ModSystem
 
         // 三叉戟
         Recipe.Create(Trident)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddRecipeGroup(VRecipeGroups.AnyGoldBar,8)
             .AddIngredient(Ruby)
             .AddIngredient(SharkFin, 3)
@@ -23,7 +23,7 @@ public class Movement : ModSystem
 
         // 混沌传送杖
         Recipe.Create(RodofDiscord)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddCondition(KilledNPC.HasBeenKilled(NPCID.ChaosElemental))
             .AddCondition(Hardmode)
             .AddIngredient(SoulofLight, 25)
@@ -37,7 +37,7 @@ public class Movement : ModSystem
             .Register();
 
         Recipe.Create(RodofDiscord)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddCondition(Hardmode)
             .AddIngredient(SoulofLight, 5)
             .AddIngredient(CrystalShard, 20)
@@ -46,14 +46,14 @@ public class Movement : ModSystem
             .Register();
 
         Recipe.Create(RodofDiscord)
-            .AddCondition(UnlimitedStyle)
+            .AddCondition(UnlimitedStyleShort)
             .AddIngredient(CrystalShard, 5)
             .AddTile(TileID.MythrilAnvil)
             .Register();
 
         // 和谐杖
         Recipe.Create(RodOfHarmony)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddCondition(DownedMoonLord)
             .AddIngredient(RainbowCrystalStaff)
             .AddIngredient(CrystalShard, 20)
@@ -63,7 +63,7 @@ public class Movement : ModSystem
 
         // 伞
         Recipe.Create(Umbrella)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddRecipeGroup(VRecipeGroups.AnyIronBar,2)
             .AddIngredient(RedPaint,3)
             .AddIngredient(WhitePaint,3)
@@ -73,13 +73,13 @@ public class Movement : ModSystem
 
         // 悲剧雨伞
         Recipe.Create(TragicUmbrella)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddIngredient<ClothierItem>()
             .AddTile(TileID.CookingPots)
             .Register();
 
         Recipe.Create(TragicUmbrella)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddCondition(DownedSkeletron)
             .AddRecipeGroup(VRecipeGroups.AnyIronBar, 2)
             .AddIngredient(BlackPaint, 6)
@@ -89,15 +89,46 @@ public class Movement : ModSystem
 
         // 魔法海螺
         Recipe.Create(MagicConch)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddCondition(KilledNPC.AnyEvilBoss)
+            .AddRecipeGroup(VRecipeGroups.AnyShell, 5)
+            .AddIngredient(FallenStarfish)
+            .AddTile(TileID.HeavyWorkBench)
+            .Register();
+
+        Recipe.Create(MagicConch)
+            .AddCondition(EnhancedStyleShort)
             .AddRecipeGroup(VRecipeGroups.AnyShell, 5)
             .AddIngredient(FallenStar)
             .AddTile(TileID.HeavyWorkBench)
             .Register();
 
         Recipe.Create(MagicConch)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
+            .AddCondition(InSkyHeight)
+            .AddRecipeGroup(VRecipeGroups.AnyShell, 5)
+            .AddTile(TileID.HeavyWorkBench)
+            .Register();
+
+        // 恶魔海螺
+        Recipe.Create(DemonConch)
+            .AddCondition(ImprovedStyleShort)
+            .AddCondition(KilledNPC.AnyEvilBoss)
+            .AddRecipeGroup(VRecipeGroups.AnyShell, 5)
+            .AddIngredient(HellstoneBar)
+            .AddTile(TileID.HeavyWorkBench)
+            .Register();
+
+        Recipe.Create(DemonConch)
+            .AddCondition(EnhancedStyleShort)
+            .AddRecipeGroup(VRecipeGroups.AnyShell, 5)
+            .AddIngredient(Hellstone)
+            .AddTile(TileID.HeavyWorkBench)
+            .Register();
+
+        Recipe.Create(DemonConch)
+            .AddCondition(EnhancedStyleShort)
+            .AddCondition(NearLava)
             .AddRecipeGroup(VRecipeGroups.AnyShell, 5)
             .AddTile(TileID.HeavyWorkBench)
             .Register();

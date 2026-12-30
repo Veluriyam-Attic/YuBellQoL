@@ -25,13 +25,13 @@ public class ShimmeringHoneybrew : VeluriyamItem
     public override void AddRecipes()
     {
         CreateRecipe()
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddCondition(NearShimmer)
             .AddIngredient(Bottle)
             .Register();
 
         CreateRecipe()
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddCondition(PocketShimmerLocked)
             .AddIngredient(Bottle)
             .Register();

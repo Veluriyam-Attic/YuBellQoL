@@ -1,4 +1,7 @@
 Conditions: {
+	UnlimitedStyleShort: Unlimited
+	EnhancedStyleShort: Enhanced
+	ImprovedStyleShort: Improved
 	UnlimitedStyle: Enable "Unlimited" Style
 	EnhancedStyle: Enable "Enhanced" or higher Style
 	ImprovedStyle: Enable "Improved" or higher Style

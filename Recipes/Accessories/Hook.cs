@@ -6,14 +6,14 @@ public class Hook : ModSystem
     {
         // 松鼠钩
         Recipe.Create(SquirrelHook)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddIngredient(Squirrel)
             .AddIngredient(VineRope)
             .AddTile(TileID.Anvils)
             .Register();
 
         Recipe.Create(SquirrelHook)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddCondition(TownNPC.MovedInBefore(NPCID.BestiaryGirl))
             .AddIngredient(VineRope)
             .AddTile(TileID.Anvils)
@@ -21,13 +21,13 @@ public class Hook : ModSystem
 
         // 蛛丝吊索
         Recipe.Create(WebSlinger)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddIngredient(WebRope, 5)
             .AddTile(TileID.Anvils)
             .Register();
 
         Recipe.Create(WebSlinger)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddCondition(KilledNPC.AnyHasBeenKilled(NPCID.WallCreeper,NPCID.WallCreeperWall,NPCID.BlackRecluse,NPCID.BlackRecluseWall))
             .AddIngredient(WebRope, 5)
             .AddTile(TileID.Anvils)
@@ -35,20 +35,20 @@ public class Hook : ModSystem
 
         // 鱼钩
         Recipe.Create(FishHook)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddIngredient<AnglerItem>()
             .AddTile(TileID.CookingPots)
             .Register();
 
         Recipe.Create(FishHook)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddCondition(AnglerQuest.MoreThanAmount(5))
             .AddIngredient<AnglerItem>()
             .AddTile(TileID.CookingPots)
             .Register();
 
         Recipe.Create(FishHook)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddIngredient(GrapplingHook)
             .AddIngredient(Sapphire, 5)
             .AddCondition(TownNPC.MovedInBefore(NPCID.Angler))
@@ -57,26 +57,26 @@ public class Hook : ModSystem
 
         // 蝙蝠钩
         Recipe.Create(BatHook)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddIngredient(BatBat)
             .AddTile(TileID.Anvils)
             .Register();
 
         // 糖棒钩
         Recipe.Create(CandyCaneHook)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddIngredient(CandyCaneBlock, 5)
             .AddTile(TileID.HeavyWorkBench)
             .Register();
 
         Recipe.Create(CandyCaneHook)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddIngredient(GreenCandyCaneBlock, 5)
             .AddTile(TileID.HeavyWorkBench)
             .Register();
 
         Recipe.Create(CandyCaneHook)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddIngredient(Diamond,3)
             .AddIngredient(Ruby,3)
             .AddTile(TileID.Anvils)
@@ -84,7 +84,7 @@ public class Hook : ModSystem
 
         // 双钩
         Recipe.Create(DualHook)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddCondition(DownedTwins)
             .AddIngredient(MechanicalEye)
             .AddIngredient(Chain)
@@ -92,7 +92,7 @@ public class Hook : ModSystem
             .Register();
 
         Recipe.Create(DualHook)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddIngredient(AdamantiteBar)
             .AddIngredient(CobaltBar)
             .AddIngredient(Chain)
@@ -100,7 +100,7 @@ public class Hook : ModSystem
             .Register();
 
         Recipe.Create(DualHook)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddCondition(Hardmode)
             .AddIngredient(Sapphire)
             .AddIngredient(Ruby)
@@ -110,13 +110,13 @@ public class Hook : ModSystem
 
         // 荧光钩
         Recipe.Create(IlluminantHook)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddIngredient(LightKey)
             .AddTile(TileID.MythrilAnvil)
             .Register();
 
         Recipe.Create(IlluminantHook)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddCondition(KilledNPC.HasBeenKilled(NPCID.BigMimicHallow))
             .AddIngredient(LightKey)
             .AddTile(TileID.MythrilAnvil)
@@ -124,13 +124,13 @@ public class Hook : ModSystem
 
         // 蠕虫钩
         Recipe.Create(WormHook)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddIngredient(NightKey)
             .AddTile(TileID.MythrilAnvil)
             .Register();
 
         Recipe.Create(WormHook)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddCondition(KilledNPC.AnyHasBeenKilled(NPCID.BigMimicCorruption,NPCID.BigMimicCrimson))
             .AddIngredient(NightKey)
             .AddTile(TileID.MythrilAnvil)
@@ -138,13 +138,13 @@ public class Hook : ModSystem
 
         // 肌腱钩
         Recipe.Create(TendonHook)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddIngredient(NightKey)
             .AddTile(TileID.MythrilAnvil)
             .Register();
 
         Recipe.Create(TendonHook)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddCondition(KilledNPC.AnyHasBeenKilled(NPCID.BigMimicCorruption, NPCID.BigMimicCrimson))
             .AddIngredient(NightKey)
             .AddTile(TileID.MythrilAnvil)
@@ -152,14 +152,14 @@ public class Hook : ModSystem
 
         // 静止钩
         Recipe.Create(StaticHook)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddIngredient<SteampunkerItem>()
             .AddTile(TileID.CookingPots)
             .Register();
 
         // 刺钩
         Recipe.Create(ThornHook)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddCondition(DownedPlantera)
             .AddIngredient(Stinger, 4)
             .AddIngredient(JungleSpores, 2)
@@ -169,7 +169,7 @@ public class Hook : ModSystem
 
         // 阴森钩
         Recipe.Create(SpookyHook)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddCondition(DownedMourningWood)
             .AddIngredient(SpookyWood, 10)
             .AddTile(TileID.WorkBenches)
@@ -177,7 +177,7 @@ public class Hook : ModSystem
 
         // 圣诞钩
         Recipe.Create(ChristmasHook)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddCondition(DownedEverscream)
             .AddIngredient(GrapplingHook)
             .AddIngredient(Diamond)
@@ -192,7 +192,7 @@ public class Hook : ModSystem
             .Register();
 
         Recipe.Create(ChristmasHook)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddCondition(DownedEverscream)
             .AddIngredient(GrapplingHook)
             .AddIngredient(FallenStar)
@@ -201,7 +201,7 @@ public class Hook : ModSystem
 
         // 反重力钩
         Recipe.Create(AntiGravityHook)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddIngredient(MartianConduitPlating, 5)
             .AddTile(TileID.Sawmill)
             .Register();

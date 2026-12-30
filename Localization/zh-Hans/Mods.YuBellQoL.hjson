@@ -1,4 +1,7 @@
 Conditions: {
+	UnlimitedStyleShort: 「无限」
+	EnhancedStyleShort: 「增强」
+	ImprovedStyleShort: 「改进」
 	UnlimitedStyle: 启用「无限」预设
 	EnhancedStyle: 启用「增强」或以上预设
 	ImprovedStyle: 启用「改进」或以上预设

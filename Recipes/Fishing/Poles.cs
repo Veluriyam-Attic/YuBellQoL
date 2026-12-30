@@ -6,20 +6,20 @@ public class Poles : ModSystem
     {
         // 甲虫钓竿
         Recipe.Create(ScarabFishingRod)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddRecipeGroup(AnyBeetle)
             .AddTile(TileID.CookingPots)
             .Register();
 
         // 机械师钓竿
         Recipe.Create(MechanicsRod)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddIngredient<MechanicItem>()
             .AddTile(TileID.CookingPots)
             .Register();
 
         Recipe.Create(MechanicsRod)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddCondition(TownNPC.MovedInBefore(NPCID.Mechanic))
             .AddIngredient(Wire, 10)
             .AddIngredient(Wrench)
@@ -28,7 +28,7 @@ public class Poles : ModSystem
 
         //玻璃钢钓竿
         Recipe.Create(FiberglassFishingPole)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddIngredient(JungleSpores, 5)
             .AddIngredient(Vine, 5)
             .AddIngredient(Glass, 20)
@@ -37,27 +37,27 @@ public class Poles : ModSystem
 
         // 熔线钓钩
         Recipe.Create(HotlineFishingHook)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddIngredient<AnglerItem>()
             .AddTile(TileID.CookingPots)
             .Register();
 
         Recipe.Create(HotlineFishingHook)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddCondition(AnglerQuest.CanObtain_HotlineFishingHook)
             .AddIngredient<AnglerItem>()
             .AddTile(TileID.CookingPots)
             .Register();
 
         Recipe.Create(HotlineFishingHook)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddRecipeGroup(VRecipeGroups.AnyEvilBar,15)
             .AddIngredient(Fireblossom)
             .AddTile(TileID.Anvils)
             .Register();
 
         Recipe.Create(HotlineFishingHook)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddRecipeGroup(VRecipeGroups.AnyEvilBar,15)
             .AddIngredient(HellstoneBar)
             .AddTile(TileID.Anvils)
@@ -65,20 +65,20 @@ public class Poles : ModSystem
 
         // 冤大头钓竿
         Recipe.Create(SittingDucksFishingRod)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddIngredient<TravelingMerchantItem>()
             .AddTile(TileID.CookingPots)
             .Register();
 
         Recipe.Create(SittingDucksFishingRod)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddRecipeGroup(VRecipeGroups.AnyEvilBar,15)
             .AddTile(TileID.Anvils)
             .Register();
 
         // 鱼饵投掷者
         Recipe.Create(BloodFishingRod)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddRecipeGroup(VRecipeGroups.AnyEvilBar, 8)
             .AddRecipeGroup(VRecipeGroups.AnyEvilDrop, 5)
             .AddIngredient(SharkFin, 2)
@@ -87,13 +87,13 @@ public class Poles : ModSystem
 
         // 金钓竿
         Recipe.Create(GoldenFishingRod)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddRecipeGroup(VRecipeGroups.AnyGoldBar,15)
             .AddTile(TileID.MythrilAnvil)
             .Register();
 
         Recipe.Create(GoldenFishingRod)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddIngredient<AnglerItem>()
             #region 全部肉前有饵力的物品各一份
             .AddIngredient(ApprenticeBait)

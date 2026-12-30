@@ -6,19 +6,19 @@ public class Accessories : ModSystem
     {
         // 优质钓鱼线
         Recipe.Create(HighTestFishingLine)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddIngredient(WebRope, 5)
             .AddTile(TileID.WorkBenches)
             .Register();
 
         Recipe.Create(HighTestFishingLine)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddIngredient<AnglerItem>()
             .AddTile(TileID.CookingPots)
             .Register();
 
         Recipe.Create(HighTestFishingLine)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(ImprovedStyleShort)
             .AddIngredient<AnglerItem>()
             .AddCondition(AnglerQuest.MoreThanAmount(5))
             .AddTile(TileID.CookingPots)

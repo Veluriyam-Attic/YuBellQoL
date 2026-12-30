@@ -6,14 +6,15 @@ public class RareTools : ModSystem
     {
         // 骨镐
         Recipe.Create(BonePickaxe)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
+            .AddCondition(DownedSkeletron)
             .AddIngredient(Bone, 15)
             .AddTile(TileID.Anvils)
             .Register();
 
         // 屠夫链锯
         Recipe.Create(ButchersChainsaw)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddCondition(DownedPlantera)
             .AddIngredient(IronBar, 5)
             .AddTile(TileID.MythrilAnvil)
@@ -21,7 +22,7 @@ public class RareTools : ModSystem
 
         // 血锤斧
         Recipe.Create(BloodHamaxe)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddCondition(Hardmode)
             .AddIngredient(CrimtaneBar, 3)
             .AddTile(TileID.Anvils)

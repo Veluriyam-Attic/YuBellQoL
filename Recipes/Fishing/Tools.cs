@@ -6,7 +6,7 @@ public class Tools : ModSystem
     {
         // 掠夺鲨
         Recipe.Create(ReaverShark)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddIngredient(SharkFin, 3)
             .AddRecipeGroup(RecipeGroupID.IronBar, 5)
             .AddTile(TileID.Anvils)
@@ -14,7 +14,7 @@ public class Tools : ModSystem
 
         // 锯齿鲨
         Recipe.Create(SawtoothShark)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddIngredient(SharkFin, 3)
             .AddRecipeGroup(RecipeGroupID.IronBar, 5)
             .AddTile(TileID.Anvils)
@@ -22,7 +22,7 @@ public class Tools : ModSystem
 
         // 岩鱼锤
         Recipe.Create(Rockfish)
-            .AddCondition(EnhancedStyle)
+            .AddCondition(EnhancedStyleShort)
             .AddIngredient(LeadBrick, 30)
             .AddTile(TileID.Anvils)
             .Register();
