@@ -16,7 +16,7 @@ public class Tools : ModSystem
         Recipe.Create(SawtoothShark)
             .AddCondition(EnhancedStyle)
             .AddIngredient(SharkFin, 3)
-            .AddIngredient(IronBar, 5)
+            .AddIngredient(RecipeGroupID.IronBar, 5)
             .AddTile(TileID.Anvils)
             .Register();
 
@@ -25,24 +25,6 @@ public class Tools : ModSystem
             .AddCondition(EnhancedStyle)
             .AddIngredient(LeadBrick, 30)
             .AddTile(TileID.Anvils)
-            .Register();
-
-        // 优质钓鱼线
-        Recipe.Create(HighTestFishingLine)
-            .AddCondition(EnhancedStyle)
-            .AddIngredient(WebRope,5)
-            .AddTile(TileID.WorkBenches)
-            .Register();
-
-        Recipe.Create(HighTestFishingLine)
-            .AddIngredient<AnglerItem>()
-            .AddCondition(EnhancedStyle)
-            .Register();
-
-        Recipe.Create(HighTestFishingLine)
-            .AddIngredient<AnglerItem>()
-            .AddCondition(AnglerQuest.MoreThanAmount(5))
-            .AddCondition(ImprovedStyle)
             .Register();
     }
 }

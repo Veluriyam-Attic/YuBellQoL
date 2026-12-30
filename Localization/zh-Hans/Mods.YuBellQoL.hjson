@@ -1,7 +1,11 @@
 Conditions: {
 	UnlimitedStyle: 启用「无限」预设
-	EnhancedStyle: 启用「增强」预设
-	ImprovedStyle: 启用「改进」预设
+	EnhancedStyle: 启用「增强」或以上预设
+	ImprovedStyle: 启用「改进」或以上预设
+	PocketShimmerUnlocked: "{$Items.ShimmeringHoneybrew.DisplayName}已解锁"
+	PocketShimmerLocked: "{$Items.ShimmeringHoneybrew.DisplayName}未解锁"
+	PocketShimmerOn: "{$Items.ShimmeringHoneybrew.DisplayName}已启用"
+	PocketShimmerOff: "{$Items.ShimmeringHoneybrew.DisplayName}未启用"
 }
 
 Configs: {
@@ -42,4 +46,23 @@ Items: {
 	TownItem.CommonTooltip: ""
 	NPCItem.CommonTooltip: ""
 	CritterItem.CommonTooltip: ""
+
+	ShimmeringHoneybrew: {
+		DisplayName: 微光蜜酿
+		Tooltip:
+			'''
+			<left>以解锁随身微光功能
+			启用后可以直接合成微光产物
+			'''
+	}
 }
+
+PocketShimmer: {
+	BuilderToggle: {
+		DisplayName: 微光蜜酿{0}
+		On: (开启)
+		Off: (关闭)
+	}
+}
+
+RecipeGroups.AnyBeetle: 甲虫

@@ -14,12 +14,14 @@ public class Accessories : ModSystem
         Recipe.Create(HighTestFishingLine)
             .AddCondition(EnhancedStyle)
             .AddIngredient<AnglerItem>()
+            .AddTile(TileID.CookingPots)
             .Register();
 
         Recipe.Create(HighTestFishingLine)
             .AddCondition(ImprovedStyle)
             .AddIngredient<AnglerItem>()
             .AddCondition(AnglerQuest.MoreThanAmount(5))
+            .AddTile(TileID.CookingPots)
             .Register();
 
     }

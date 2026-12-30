@@ -6,7 +6,7 @@ public abstract class BaseTowntem : BaseNPCItem
     private float _headHalfHeight;
 
     public override string Texture => $"Terraria/Images/NPC_Head_{NPC.TypeToDefaultHeadIndex(NPCType)}";
-    public override LocalizedText Tooltip => Language.GetText($"Mods.YuBellQoL.Items.TownItem.CommonTooltip");
+    public override LocalizedText Tooltip => GetText($"Mods.YuBellQoL.Items.TownItem.CommonTooltip");
 
     public override void SetStaticDefaults()
     {

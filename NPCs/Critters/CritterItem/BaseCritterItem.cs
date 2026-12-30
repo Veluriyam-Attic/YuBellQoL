@@ -2,7 +2,7 @@
 
 public abstract class BaseCritterItem : BaseNPCItem
 {
-    public override LocalizedText Tooltip => Language.GetText($"Mods.YuBellQoL.Items.CritterItem.CommonTooltip");
+    public override LocalizedText Tooltip => GetText($"Mods.YuBellQoL.Items.CritterItem.CommonTooltip");
 
     public override void SetDefaults()
     {

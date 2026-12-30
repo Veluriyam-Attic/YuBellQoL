@@ -7,7 +7,7 @@ public class MysticSlimeItem : BaseTowntem
     public override void AddRecipes()
     {
         CreateRecipe()
-            .AddIngredient(Frog)
+            .AddIngredient<MysticFrogItem>()
             .AddIngredient(PurificationPowder)
             .AddIngredient(Gel, 10)
             .AddCondition(InJungle)

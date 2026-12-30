@@ -13,13 +13,13 @@ public class DPSPlayer : ModPlayer
             DamageData.IsBosses = false;
             Main.NewText(string.Concat(new string[]
             {
-                    Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.YouHaveHit"),
+                    GetTextValue("Mods.YuBellQoL.BetterDamageCalc.YouHaveHit"),
                     DamageData.TotalHit.ToString(),
-                    Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.TimesAndCrit"),
+                    GetTextValue("Mods.YuBellQoL.BetterDamageCalc.TimesAndCrit"),
                     DamageData.CritHit.ToString(),
-                    Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.TimesAndCritRate"),
+                    GetTextValue("Mods.YuBellQoL.BetterDamageCalc.TimesAndCritRate"),
                     Math.Round((double)((float)DamageData.CritHit / (float)DamageData.TotalHit * 100f), 3).ToString(),
-                    Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Percentage3")
+                    GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Percentage3")
             }), new Color?(Color.LightPink));
             this.CalcPercent();
             DamageData.Reset();
@@ -28,7 +28,7 @@ public class DPSPlayer : ModPlayer
 
     public void CalcPercent()
     {
-        Main.NewText(Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Line1"), new Color?(Color.LightGreen));
+        Main.NewText(GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Line1"), new Color?(Color.LightGreen));
         if (BetterDamageCalcNew.config.CalcDamageByNPC)
         {
             using (Dictionary<int, NPCDataClass>.KeyCollection.Enumerator enumerator = DamageData.NPCData.Keys.GetEnumerator())
@@ -39,7 +39,7 @@ public class DPSPlayer : ModPlayer
                     string name = Lang.GetNPCName(NPCType).Value;
                     if (DamageData.NPCData[NPCType].SegmentType != -1)
                     {
-                        name = name + Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.SegMark") + Lang.GetNPCName(DamageData.NPCData[NPCType].SegmentType).Value + ")";
+                        name = name + GetTextValue("Mods.YuBellQoL.BetterDamageCalc.SegMark") + Lang.GetNPCName(DamageData.NPCData[NPCType].SegmentType).Value + ")";
                     }
                     Main.NewText("                [" + name + "]", new Color?(Color.LightGreen));
                     float TotalDmgForThisNPC = (float)DamageData.NPCData[NPCType].TotalDamage;
@@ -49,11 +49,11 @@ public class DPSPlayer : ModPlayer
                         Main.NewText(string.Concat(new string[]
                         {
                                 Lang.GetItemName(ItemType).Value,
-                                Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.DamageDealt"),
+                                GetTextValue("Mods.YuBellQoL.BetterDamageCalc.DamageDealt"),
                                 DamageData.NPCData[NPCType].MeleeDmg[ItemType].ToString(),
-                                Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Percentage1"),
+                                GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Percentage1"),
                                 Math.Round((double)((float)DamageData.NPCData[NPCType].MeleeDmg[ItemType] / TotalDmgForThisNPC * 100f), 3).ToString(),
-                                Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Percentage2")
+                                GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Percentage2")
                         }), new Color?(Color.LightGreen));
                     }
                     foreach (string ProjName in DamageData.NPCData[NPCType].ProjDmg.Keys)
@@ -61,11 +61,11 @@ public class DPSPlayer : ModPlayer
                         Main.NewText(string.Concat(new string[]
                         {
                                 ProjName,
-                                Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.DamageDealt"),
+                                GetTextValue("Mods.YuBellQoL.BetterDamageCalc.DamageDealt"),
                                 DamageData.NPCData[NPCType].ProjDmg[ProjName].ToString(),
-                                Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Percentage1"),
+                                GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Percentage1"),
                                 Math.Round((double)((float)DamageData.NPCData[NPCType].ProjDmg[ProjName] / TotalDmgForThisNPC * 100f), 3).ToString(),
-                                Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Percentage2")
+                                GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Percentage2")
                         }), new Color?(Color.LightGreen));
                     }
                     if (BetterDamageCalcNew.config.CalcOtherDamage)
@@ -75,16 +75,16 @@ public class DPSPlayer : ModPlayer
                             float value = (float)DamageData.NPCData[NPCType].TotalLife - TotalDmgForThisNPCIncludeSegs;
                             if (value > 0f)
                             {
-                                Main.NewText(Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.OtherDamage") + value.ToString() + Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Dot"), new Color?(Color.LightGreen));
+                                Main.NewText(GetTextValue("Mods.YuBellQoL.BetterDamageCalc.OtherDamage") + value.ToString() + GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Dot"), new Color?(Color.LightGreen));
                             }
                             else
                             {
-                                Main.NewText(Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.OtherDamageTooSmall"), new Color?(Color.LightGreen));
+                                Main.NewText(GetTextValue("Mods.YuBellQoL.BetterDamageCalc.OtherDamageTooSmall"), new Color?(Color.LightGreen));
                             }
                         }
                         else
                         {
-                            Main.NewText(Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.OtherDamageSegs"), new Color?(Color.LightGreen));
+                            Main.NewText(GetTextValue("Mods.YuBellQoL.BetterDamageCalc.OtherDamageSegs"), new Color?(Color.LightGreen));
                         }
                     }
                 }
@@ -124,11 +124,11 @@ public class DPSPlayer : ModPlayer
             Main.NewText(string.Concat(new string[]
             {
                     Lang.GetItemName(ItemType3).Value,
-                    Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.DamageDealt"),
+                    GetTextValue("Mods.YuBellQoL.BetterDamageCalc.DamageDealt"),
                     TotalMeleeDmg[ItemType3].ToString(),
-                    Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Percentage1"),
+                    GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Percentage1"),
                     Math.Round((double)((float)TotalMeleeDmg[ItemType3] / TotalDmg * 100f), 3).ToString(),
-                    Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Percentage2")
+                    GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Percentage2")
             }), new Color?(Color.LightGreen));
         }
         foreach (string ProjName3 in TotalProjDmg.Keys)
@@ -136,15 +136,15 @@ public class DPSPlayer : ModPlayer
             Main.NewText(string.Concat(new string[]
             {
                     ProjName3,
-                    Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.DamageDealt"),
+                    GetTextValue("Mods.YuBellQoL.BetterDamageCalc.DamageDealt"),
                     TotalProjDmg[ProjName3].ToString(),
-                    Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Percentage1"),
+                    GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Percentage1"),
                     Math.Round((double)((float)TotalProjDmg[ProjName3] / TotalDmg * 100f), 3).ToString(),
-                    Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Percentage2")
+                    GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Percentage2")
             }), new Color?(Color.LightGreen));
         }
     IL_0684:
-        Main.NewText(Language.GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Line2"), new Color?(Color.LightGreen));
+        Main.NewText(GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Line2"), new Color?(Color.LightGreen));
     }
 
     public override void OnHitNPCWithItem(Item item, NPC target, NPC.HitInfo hit, int damageDone)

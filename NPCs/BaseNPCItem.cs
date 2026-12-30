@@ -9,7 +9,7 @@ public abstract class BaseNPCItem : ModItem
     public override string Texture => $"Terraria/Images/NPC_{NPCType}";
 
     public override LocalizedText DisplayName => Lang.GetNPCName(NPCType);
-    public override LocalizedText Tooltip => Language.GetText($"Mods.YuBellQoL.Items.NPCItem.CommonTooltip");
+    public override LocalizedText Tooltip => GetText($"Mods.YuBellQoL.Items.NPCItem.CommonTooltip");
 
     public override void SetStaticDefaults()
     {
