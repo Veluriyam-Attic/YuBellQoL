@@ -51,36 +51,36 @@ public class Poles : ModSystem
 
         Recipe.Create(HotlineFishingHook)
             .AddCondition(EnhancedStyle)
-            .AddRecipeGroup(BarGroups.AnyEvilBar,15)
+            .AddRecipeGroup(VRecipeGroups.AnyEvilBar,15)
             .AddIngredient(Fireblossom)
             .AddTile(TileID.Anvils)
             .Register();
 
         Recipe.Create(HotlineFishingHook)
             .AddCondition(EnhancedStyle)
-            .AddRecipeGroup(BarGroups.AnyEvilBar,15)
+            .AddRecipeGroup(VRecipeGroups.AnyEvilBar,15)
             .AddIngredient(HellstoneBar)
             .AddTile(TileID.Anvils)
             .Register();
 
         // 冤大头钓竿
         Recipe.Create(SittingDucksFishingRod)
-            .AddCondition(ImprovedStyle)
+            .AddCondition(EnhancedStyle)
             .AddIngredient<TravelingMerchantItem>()
             .AddTile(TileID.CookingPots)
             .Register();
 
         Recipe.Create(SittingDucksFishingRod)
-            .AddCondition(EnhancedStyle)
-            .AddRecipeGroup(BarGroups.AnyEvilBar,15)
+            .AddCondition(ImprovedStyle)
+            .AddRecipeGroup(VRecipeGroups.AnyEvilBar,15)
             .AddTile(TileID.Anvils)
             .Register();
 
         // 鱼饵投掷者
         Recipe.Create(BloodFishingRod)
             .AddCondition(EnhancedStyle)
-            .AddRecipeGroup(BarGroups.AnyEvilBar, 8)
-            .AddRecipeGroup(MaterialGroups.AnyEvilDrop, 5)
+            .AddRecipeGroup(VRecipeGroups.AnyEvilBar, 8)
+            .AddRecipeGroup(VRecipeGroups.AnyEvilDrop, 5)
             .AddIngredient(SharkFin, 2)
             .AddTile(TileID.Anvils)
             .Register();
@@ -88,7 +88,7 @@ public class Poles : ModSystem
         // 金钓竿
         Recipe.Create(GoldenFishingRod)
             .AddCondition(EnhancedStyle)
-            .AddRecipeGroup(BarGroups.AnyGoldBar,15)
+            .AddRecipeGroup(VRecipeGroups.AnyGoldBar,15)
             .AddTile(TileID.MythrilAnvil)
             .Register();
 

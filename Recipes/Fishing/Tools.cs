@@ -1,4 +1,4 @@
-﻿namespace YuBellQoL.Recipes.Fishing;
+namespace YuBellQoL.Recipes.Fishing;
 
 public class Tools : ModSystem
 {
@@ -16,7 +16,7 @@ public class Tools : ModSystem
         Recipe.Create(SawtoothShark)
             .AddCondition(EnhancedStyle)
             .AddIngredient(SharkFin, 3)
-            .AddIngredient(RecipeGroupID.IronBar, 5)
+            .AddRecipeGroup(RecipeGroupID.IronBar, 5)
             .AddTile(TileID.Anvils)
             .Register();
 
