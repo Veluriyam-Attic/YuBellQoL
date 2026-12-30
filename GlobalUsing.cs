@@ -27,3 +27,5 @@ global using static VeluriyamLib.Content.Maths.VMath;
 global using static YuBellQoL.Conditions.MainCondition;
 global using static YuBellQoL.Core.StyleConfig;
 global using static YuBellQoL.Core.StyleConfig.QolStyle;
+global using YuBellQoL.NPCs.TownNPCs.TownItem.NPCs;
+global using static VeluriyamLib.Content.Conditions.VConditions;

@@ -27,33 +27,22 @@ public class Tools : ModSystem
             .AddTile(TileID.Anvils)
             .Register();
 
-        // 松鼠钩
-        Recipe.Create(SquirrelHook)
-            .AddCondition(ImprovedStyle)
-            .AddIngredient(Squirrel)
-            .AddIngredient(VineRope)
-            .AddTile(TileID.Anvils)
-            .Register();
-
-        // 蛛丝吊索
-        Recipe.Create(WebSlinger)
-            .AddCondition(EnhancedStyle)
-            .AddIngredient(WebRope, 5)
-            .AddTile(TileID.Anvils)
-            .Register();
-
-        Recipe.Create(WebSlinger)
-            .AddCondition(ImprovedStyle)
-            .AddIngredient(SpiderFang)
-            .AddIngredient(WebRope, 5)
-            .AddTile(TileID.Anvils)
-            .Register();
-
         // 优质钓鱼线
         Recipe.Create(HighTestFishingLine)
             .AddCondition(EnhancedStyle)
             .AddIngredient(WebRope,5)
             .AddTile(TileID.WorkBenches)
+            .Register();
+
+        Recipe.Create(HighTestFishingLine)
+            .AddIngredient<AnglerItem>()
+            .AddCondition(EnhancedStyle)
+            .Register();
+
+        Recipe.Create(HighTestFishingLine)
+            .AddIngredient<AnglerItem>()
+            .AddCondition(AnglerQuest.MoreThanAmount(5))
+            .AddCondition(ImprovedStyle)
             .Register();
     }
 }
