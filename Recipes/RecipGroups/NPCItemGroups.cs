@@ -1,4 +1,4 @@
-﻿namespace YuBellQoL.Recipes.RecipGroups;
+namespace YuBellQoL.Recipes.RecipGroups;
 
 public class NPCItemGroups : ModSystem
 {
@@ -8,7 +8,7 @@ public class NPCItemGroups : ModSystem
     {
         AnyBeetle = RegisterGroupAny(
             this.Mod,
-            "AnyBeetle",
+            nameof(AnyBeetle),
             "Mods.YuBellQoL.RecipeGroups.AnyBeetle",
             [ItemType<CochinealBeetleItem>(), ItemType<CyanBeetleItem>(), ItemType<LacBeetleItem>()]
             );

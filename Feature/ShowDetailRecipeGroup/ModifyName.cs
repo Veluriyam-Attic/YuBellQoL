@@ -11,8 +11,7 @@
                     Func<string> original = kv.Value.GetText;
                     kv.Value.GetText = () => original() +
                         (ShowDetailRecipGroupConfig.Instance.ShowDetailRecipGroup
-                            ? $" ({string.Join(", ", kv.Value.ValidItems.Select(t => Lang.GetItemName(t).Value).Distinct())})"
-                            : "");
+                            ? $" ({string.Join(", ", kv.Value.ValidItems.Select(t => Lang.GetItemName(t).Value).Distinct())})" : "");
 
                     return kv.Value;
                 });

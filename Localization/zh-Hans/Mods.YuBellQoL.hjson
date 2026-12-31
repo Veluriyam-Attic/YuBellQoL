@@ -1,10 +1,10 @@
 Conditions: {
-	UnlimitedStyleShort: 「无限」
-	EnhancedStyleShort: 「增强」
-	ImprovedStyleShort: 「改进」
-	UnlimitedStyle: 启用「无限」预设
-	EnhancedStyle: 启用「增强」或以上预设
-	ImprovedStyle: 启用「改进」或以上预设
+	UnlimitedStyleShort: 「{$Configs.QolStyle.Unlimited.Label}」
+	EnhancedStyleShort: 「{$Configs.QolStyle.Enhanced.Label}」
+	ImprovedStyleShort: 「{$Configs.QolStyle.Improved.Label}」
+	UnlimitedStyle: 启用「{$Configs.QolStyle.Unlimited.Label}」预设
+	EnhancedStyle: 启用「{$Configs.QolStyle.Enhanced.Label}」或以上预设
+	ImprovedStyle: 启用「{$Configs.QolStyle.Improved.Label}」或以上预设
 	PocketShimmerUnlocked: "{$Items.ShimmeringHoneybrew.DisplayName}已解锁"
 	PocketShimmerLocked: "{$Items.ShimmeringHoneybrew.DisplayName}未解锁"
 	PocketShimmerOn: "{$Items.ShimmeringHoneybrew.DisplayName}已启用"
@@ -18,7 +18,7 @@ Configs: {
 			Tooltip:
 				'''
 				选择你想要的预设：
-				默认为增强预设
+				默认为{$Configs.QolStyle.Enhanced.Label}预设
 				'''
 		}
 
@@ -41,14 +41,20 @@ Configs: {
 			Label: 改进
 		}
 
-		Tooltip: ""
+		Tooltip:
+			'''
+			切换本Mod功能的预设
+			{$Configs.QolStyle.Improved.Label}: 一些优化，但是代价微贵，注重原本游戏流程，更多的是保底
+			{$Configs.QolStyle.Enhanced.Label}: 大型优化，代价较为便宜，注重简化游戏流程，更多的是便捷
+			{$Configs.QolStyle.Unlimited.Label}: 偏向于作弊的设计理念
+			'''
 	}
 
 	ShowDetailRecipGroupConfig: {
-		DisplayName: 显示配方组包含物品详情
+		DisplayName: 配方组详情
 
 		ShowDetailRecipGroup: {
-			Label: 显示配方组包含物品详情
+			Label: 显示配方组对应的物品详情
 			Tooltip:
 				'''
 				开启后在合成表中查看时
@@ -76,7 +82,7 @@ Items: {
 
 PocketShimmer: {
 	BuilderToggle: {
-		DisplayName: 微光蜜酿{0}
+		DisplayName: "{$Items.ShimmeringHoneybrew.DisplayName}{0}"
 		On: (开启)
 		Off: (关闭)
 	}

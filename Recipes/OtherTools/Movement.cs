@@ -132,5 +132,28 @@ public class Movement : ModSystem
             .AddRecipeGroup(VRecipeGroups.AnyShell, 5)
             .AddTile(TileID.HeavyWorkBench)
             .Register();
+
+        // 耍蛇者长笛
+        Recipe.Create(MysticCoilSnake)
+            .AddCondition(ImprovedStyleShort)
+            .AddRecipeGroup(VRecipeGroups.AnyGoldBar, 50)
+            .AddRecipeGroup(VRecipeGroups.AnyRope, 500)
+            .AddTile(TileID.Anvils)
+            .Register();
+
+        Recipe.Create(MysticCoilSnake)
+            .AddCondition(ImprovedStyleShort)
+            .AddRecipeGroup(VRecipeGroups.AnyGoldBar, 50)
+            .AddRecipeGroup(VRecipeGroups.AnyRopeCoil, 50)
+            .AddTile(TileID.Anvils)
+            .Register();
+
+        Recipe.Create(MysticCoilSnake)
+            .AddCondition(EnhancedStyleShort)
+            .AddRecipeGroup(VRecipeGroups.AnyGoldBar, 5)
+            .AddTile(TileID.Anvils)
+            .Register();
+
+
     }
 }
