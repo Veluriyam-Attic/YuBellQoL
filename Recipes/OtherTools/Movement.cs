@@ -15,7 +15,7 @@ public class Movement : ModSystem
         // 三叉戟
         Recipe.Create(Trident)
             .AddCondition(ImprovedStyleShort)
-            .AddRecipeGroup(VRecipeGroups.AnyGoldBar,8)
+            .AddRecipeGroup(VRecipeGroups.AnyGoldBar,10)
             .AddIngredient(Ruby)
             .AddIngredient(SharkFin, 3)
             .AddTile(TileID.Anvils)

@@ -1,4 +1,4 @@
-﻿global using Microsoft.Xna.Framework;
+global using Microsoft.Xna.Framework;
 global using Microsoft.Xna.Framework.Graphics;
 global using ReLogic.Content;
 global using System;
@@ -31,6 +31,7 @@ global using YuBellQoL.NPCs.TownNPCs.TownItem.NPCs;
 global using static VeluriyamLib.Content.Conditions.VConditions;
 global using VeluriyamLib.Content.BaseClass;
 global using VeluriyamLib.Content.ExtensionMethods;
+global using VeluriyamMagicNumber;
 global using YuBellQoL.Feature.PocketShimmer;
 global using Terraria.Audio;
 global using static YuBellQoL.Conditions.FeatureCondition;

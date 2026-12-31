@@ -16,7 +16,7 @@ public class RareTools : ModSystem
         Recipe.Create(ButchersChainsaw)
             .AddCondition(EnhancedStyleShort)
             .AddCondition(DownedPlantera)
-            .AddIngredient(IronBar, 5)
+            .AddIngredient(IronBar, 15)
             .AddTile(TileID.MythrilAnvil)
             .Register();
 
@@ -24,7 +24,7 @@ public class RareTools : ModSystem
         Recipe.Create(BloodHamaxe)
             .AddCondition(EnhancedStyleShort)
             .AddCondition(Hardmode)
-            .AddIngredient(CrimtaneBar, 3)
+            .AddIngredient(CrimtaneBar, 15)
             .AddTile(TileID.Anvils)
             .Register();
     }

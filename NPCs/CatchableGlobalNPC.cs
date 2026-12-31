@@ -4,7 +4,7 @@ public sealed class CatchableGlobalNPC : GlobalNPC
 {
     private static readonly int[] CatchItems = new int[NPCLoader.NPCCount];
 
-    public static void Register(int npcType, int itemType)
+    public static void Register([MagicNumber(typeof(NPCID))] int npcType, [MagicNumber(typeof(ItemID))] int itemType)
     {
         if ((uint)npcType < (uint)CatchItems.Length)
         {
