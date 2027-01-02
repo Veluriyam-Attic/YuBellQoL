@@ -2,15 +2,15 @@ Conditions: {
 	UnlimitedStyleShort: 「{$Configs.QolStyle.Unlimited.Label}」
 	EnhancedStyleShort: 「{$Configs.QolStyle.Enhanced.Label}」
 	ImprovedStyleShort: 「{$Configs.QolStyle.Improved.Label}」
+	DisabledStyleShort: 「{$Configs.QolStyle.Disabled.Label}」
 	UnlimitedStyle: 启用「{$Configs.QolStyle.Unlimited.Label}」预设
 	EnhancedStyle: 启用「{$Configs.QolStyle.Enhanced.Label}」或以上预设
 	ImprovedStyle: 启用「{$Configs.QolStyle.Improved.Label}」或以上预设
+	DisabledStyle: 启用「{$Configs.QolStyle.Disabled.Label}」预设
 	PocketShimmerUnlocked: "{$Items.Feature.ShimmeringHoneybrew.DisplayName}已解锁"
 	PocketShimmerLocked: "{$Items.Feature.ShimmeringHoneybrew.DisplayName}未解锁"
 	PocketShimmerOn: "{$Items.Feature.ShimmeringHoneybrew.DisplayName}已启用"
 	PocketShimmerOff: "{$Items.Feature.ShimmeringHoneybrew.DisplayName}未启用"
-	DisabledStyleShort: 「{$Configs.QolStyle.Disabled.Label}」
-	DisabledStyle: 启用「{$Configs.QolStyle.Disabled.Label}」预设
 }
 
 Configs: {
@@ -29,18 +29,18 @@ Configs: {
 
 	QolStyle: {
 		Unlimited: {
-			Tooltip: ""
 			Label: 无限
+			Tooltip: 偏向于作弊的设计理念
 		}
 
 		Enhanced: {
-			Tooltip: ""
 			Label: 增强
+			Tooltip: 大型优化，代价较为便宜，注重简化游戏流程，更多的是便捷
 		}
 
 		Improved: {
-			Tooltip: ""
 			Label: 改进
+			Tooltip: 一些优化，但是代价微贵，注重原本游戏流程，更多的是保底
 		}
 
 		Tooltip:
@@ -53,8 +53,8 @@ Configs: {
 			'''
 
 		Disabled: {
+			Tooltip: 关闭大部分功能
 			Label: 禁用
-			Tooltip: ""
 		}
 	}
 
