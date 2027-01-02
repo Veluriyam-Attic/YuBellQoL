@@ -1,6 +1,0 @@
-﻿namespace YuBellQoL.NPCs.TownNPCs.TownItem.NPCs;
-
-public class GolferItem : BaseTowntem
-{
-    public override int NPCType => NPCID.Golfer;
-}

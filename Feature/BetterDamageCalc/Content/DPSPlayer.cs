@@ -147,7 +147,7 @@ public class DPSPlayer : ModPlayer
         Main.NewText(GetTextValue("Mods.YuBellQoL.BetterDamageCalc.Line2"), new Color?(Color.LightGreen));
     }
 
-    public override void OnHitNPCWithItem(Item item, NPC target, NPC.HitInfo hit, int damageDone)
+    public override void OnHitNPCWithItem(Terraria.Item item, NPC target, NPC.HitInfo hit, int damageDone)
     {
         if (target.friendly)
         {

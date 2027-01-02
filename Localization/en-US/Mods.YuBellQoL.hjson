@@ -5,10 +5,12 @@ Conditions: {
 	UnlimitedStyle: Enable "Unlimited" Style
 	EnhancedStyle: Enable "Enhanced" or higher Style
 	ImprovedStyle: Enable "Improved" or higher Style
-	PocketShimmerUnlocked: "{$Items.ShimmeringHoneybrew.DisplayName} unlocked"
-	PocketShimmerLocked: "{$Items.ShimmeringHoneybrew.DisplayName} lcked"
-	PocketShimmerOn: "{$Items.ShimmeringHoneybrew.DisplayName} enabled"
-	PocketShimmerOff: "{$Items.ShimmeringHoneybrew.DisplayName} disabled"
+	PocketShimmerUnlocked: "{$Items.Feature.ShimmeringHoneybrew.DisplayName} unlocked"
+	PocketShimmerLocked: "{$Items.Feature.ShimmeringHoneybrew.DisplayName} locked"
+	PocketShimmerOn: "{$Items.Feature.ShimmeringHoneybrew.DisplayName} enabled"
+	PocketShimmerOff: "{$Items.Feature.ShimmeringHoneybrew.DisplayName} disabled"
+	DisabledStyleShort: Disabled
+	DisabledStyle: Enable "Disabled" Style
 }
 
 Configs: {
@@ -42,6 +44,11 @@ Configs: {
 		}
 
 		Tooltip: ""
+
+		Disabled: {
+			Label: Disabled
+			Tooltip: ""
+		}
 	}
 
 	ShowDetailRecipGroupConfig: {
@@ -55,17 +62,33 @@ Configs: {
 }
 
 Items: {
-	TownItem.CommonTooltip: ""
-	NPCItem.CommonTooltip: ""
-	CritterItem.CommonTooltip: ""
+	NPCItem: {
+		Town.CommonTooltip: ""
+		NPC.CommonTooltip: ""
+		Critter.CommonTooltip: ""
+	}
 
-	ShimmeringHoneybrew: {
-		DisplayName: Shimmering Honeybrew
-		Tooltip:
-			'''
-			<left> to unlock the Pocket Shimmer feature
-			Allows Shimmer transmutations to be crafted directly when enabled
-			'''
+	Feature: {
+		ShimmeringHoneybrew: {
+			DisplayName: Shimmering Honeybrew
+			Tooltip:
+				'''
+				<left> to unlock the Pocket Shimmer feature
+				Allows Shimmer transmutations to be crafted directly when enabled
+				'''
+		}
+	}
+
+	VanillaUnimplemented: {
+		LeafBlock: {
+			DisplayName: Leaf Block
+			Tooltip: ""
+		}
+
+		MahoganyLeafBlock: {
+			DisplayName: Mahogany Leaf Block
+			Tooltip: ""
+		}
 	}
 }
 

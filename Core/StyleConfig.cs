@@ -6,6 +6,7 @@ public class StyleConfig : ModConfig
 
     public enum QolStyle
     {
+        Disabled,
         Improved,
         Enhanced,
         Unlimited,

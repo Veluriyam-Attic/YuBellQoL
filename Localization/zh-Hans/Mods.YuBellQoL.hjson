@@ -5,10 +5,12 @@ Conditions: {
 	UnlimitedStyle: 启用「{$Configs.QolStyle.Unlimited.Label}」预设
 	EnhancedStyle: 启用「{$Configs.QolStyle.Enhanced.Label}」或以上预设
 	ImprovedStyle: 启用「{$Configs.QolStyle.Improved.Label}」或以上预设
-	PocketShimmerUnlocked: "{$Items.ShimmeringHoneybrew.DisplayName}已解锁"
-	PocketShimmerLocked: "{$Items.ShimmeringHoneybrew.DisplayName}未解锁"
-	PocketShimmerOn: "{$Items.ShimmeringHoneybrew.DisplayName}已启用"
-	PocketShimmerOff: "{$Items.ShimmeringHoneybrew.DisplayName}未启用"
+	PocketShimmerUnlocked: "{$Items.Feature.ShimmeringHoneybrew.DisplayName}已解锁"
+	PocketShimmerLocked: "{$Items.Feature.ShimmeringHoneybrew.DisplayName}未解锁"
+	PocketShimmerOn: "{$Items.Feature.ShimmeringHoneybrew.DisplayName}已启用"
+	PocketShimmerOff: "{$Items.Feature.ShimmeringHoneybrew.DisplayName}未启用"
+	DisabledStyleShort: 「{$Configs.QolStyle.Disabled.Label}」
+	DisabledStyle: 启用「{$Configs.QolStyle.Disabled.Label}」预设
 }
 
 Configs: {
@@ -44,10 +46,16 @@ Configs: {
 		Tooltip:
 			'''
 			切换本Mod功能的预设
+			{$Configs.QolStyle.Disabled.Label}: 关闭大部分功能
 			{$Configs.QolStyle.Improved.Label}: 一些优化，但是代价微贵，注重原本游戏流程，更多的是保底
 			{$Configs.QolStyle.Enhanced.Label}: 大型优化，代价较为便宜，注重简化游戏流程，更多的是便捷
 			{$Configs.QolStyle.Unlimited.Label}: 偏向于作弊的设计理念
 			'''
+
+		Disabled: {
+			Label: 禁用
+			Tooltip: ""
+		}
 	}
 
 	ShowDetailRecipGroupConfig: {
@@ -66,23 +74,39 @@ Configs: {
 }
 
 Items: {
-	TownItem.CommonTooltip: ""
-	NPCItem.CommonTooltip: ""
-	CritterItem.CommonTooltip: ""
+	NPCItem: {
+		Town.CommonTooltip: ""
+		NPC.CommonTooltip: ""
+		Critter.CommonTooltip: ""
+	}
 
-	ShimmeringHoneybrew: {
-		DisplayName: 微光蜜酿
-		Tooltip:
-			'''
-			<left>以解锁随身微光功能
-			启用后可以直接合成微光产物
-			'''
+	Feature: {
+		ShimmeringHoneybrew: {
+			DisplayName: 微光蜜酿
+			Tooltip:
+				'''
+				<left>以解锁随身微光功能
+				启用后可以直接合成微光产物
+				'''
+		}
+	}
+
+	VanillaUnimplemented: {
+		LeafBlock: {
+			DisplayName: 树叶块
+			Tooltip: ""
+		}
+
+		MahoganyLeafBlock: {
+			DisplayName: 红木树叶块
+			Tooltip: ""
+		}
 	}
 }
 
 PocketShimmer: {
 	BuilderToggle: {
-		DisplayName: "{$Items.ShimmeringHoneybrew.DisplayName}{0}"
+		DisplayName: "{$Items.Feature.ShimmeringHoneybrew.DisplayName}{0}"
 		On: (开启)
 		Off: (关闭)
 	}
